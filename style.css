@@ -1,0 +1,2543 @@
+body {
+  --color-page-background: #f6f3ee;
+  --color-card: #ffffff;
+  --color-text: #2b3a33;
+  --color-text-soft: #7a857e;
+  --color-border: #e9e5dd;
+  --color-green: #5c7d69;
+  --color-green-dark: #456354;
+  --color-green-light: #e7efe9;
+  --color-brown: #a8794b;
+  --color-brown-dark: #8f6439;
+  --color-cafe: #b78d62;
+  --color-cafe-dark: #9c7650;
+  --shadow-soft: 0 6px 20px rgba(60, 80, 68, 0.08);
+  color-scheme: light;
+  --lentil-soup-quantity: 0;
+  --lentil-soup-total: calc(var(--lentil-soup-quantity) * 85);
+  --vegetable-barley-soup-quantity: 0;
+  --vegetable-barley-soup-total: calc(var(--vegetable-barley-soup-quantity) * 90);
+  --mushroom-soup-quantity: 0;
+  --mushroom-soup-total: calc(var(--mushroom-soup-quantity) * 120);
+  --chicken-soup-quantity: 0;
+  --chicken-soup-total: calc(var(--chicken-soup-quantity) * 100);
+  --shrimp-soup-quantity: 0;
+  --shrimp-soup-total: calc(var(--shrimp-soup-quantity) * 190);
+  --tomato-soup-quantity: 0;
+  --tomato-soup-total: calc(var(--tomato-soup-quantity) * 80);
+  --kofta-quantity: 0;
+  --kofta-total: calc(var(--kofta-quantity) * 280);
+  --kebab-quantity: 0;
+  --kebab-total: calc(var(--kebab-quantity) * 420);
+  --kofta-halabi-quantity: 0;
+  --kofta-halabi-total: calc(var(--kofta-halabi-quantity) * 300);
+  --mixed-grill-quantity: 0;
+  --mixed-grill-total: calc(var(--mixed-grill-quantity) * 560);
+  --lamb-chops-quantity: 0;
+  --lamb-chops-total: calc(var(--lamb-chops-quantity) * 680);
+  --lamb-tarb-quantity: 0;
+  --lamb-tarb-total: calc(var(--lamb-tarb-quantity) * 360);
+  --sausage-quantity: 0;
+  --sausage-total: calc(var(--sausage-quantity) * 240);
+  --veal-steak-quantity: 0;
+  --veal-steak-total: calc(var(--veal-steak-quantity) * 450);
+  --grilled-chicken-breast-quantity: 0;
+  --grilled-chicken-breast-total: calc(var(--grilled-chicken-breast-quantity) * 220);
+  --grilled-chicken-fillet-quantity: 0;
+  --grilled-chicken-fillet-total: calc(var(--grilled-chicken-fillet-quantity) * 200);
+  --shish-tawook-quantity: 0;
+  --shish-tawook-total: calc(var(--shish-tawook-quantity) * 210);
+  --half-chicken-quantity: 0;
+  --half-chicken-total: calc(var(--half-chicken-quantity) * 240);
+  --chicken-shawarma-quantity: 0;
+  --chicken-shawarma-total: calc(var(--chicken-shawarma-quantity) * 190);
+  --fried-shrimp-quantity: 0;
+  --fried-shrimp-total: calc(var(--fried-shrimp-quantity) * 440);
+  --grilled-shrimp-quantity: 0;
+  --grilled-shrimp-total: calc(var(--grilled-shrimp-quantity) * 470);
+  --butterfly-shrimp-quantity: 0;
+  --butterfly-shrimp-total: calc(var(--butterfly-shrimp-quantity) * 480);
+  --garlic-shrimp-quantity: 0;
+  --garlic-shrimp-total: calc(var(--garlic-shrimp-quantity) * 490);
+  --shrimp-tajin-quantity: 0;
+  --shrimp-tajin-total: calc(var(--shrimp-tajin-quantity) * 500);
+  --espresso-quantity: 0;
+  --espresso-total: calc(var(--espresso-quantity) * 55);
+  --double-espresso-quantity: 0;
+  --double-espresso-total: calc(var(--double-espresso-quantity) * 75);
+  --americano-quantity: 0;
+  --americano-total: calc(var(--americano-quantity) * 70);
+  --cappuccino-quantity: 0;
+  --cappuccino-total: calc(var(--cappuccino-quantity) * 95);
+  --latte-quantity: 0;
+  --latte-total: calc(var(--latte-quantity) * 100);
+  --flat-white-quantity: 0;
+  --flat-white-total: calc(var(--flat-white-quantity) * 100);
+  --spanish-latte-quantity: 0;
+  --spanish-latte-total: calc(var(--spanish-latte-quantity) * 120);
+  --caramel-macchiato-quantity: 0;
+  --caramel-macchiato-total: calc(var(--caramel-macchiato-quantity) * 120);
+  --iced-coffee-quantity: 0;
+  --iced-coffee-total: calc(var(--iced-coffee-quantity) * 105);
+  --coffee-frappe-quantity: 0;
+  --coffee-frappe-total: calc(var(--coffee-frappe-quantity) * 125);
+  --iced-matcha-quantity: 0;
+  --iced-matcha-total: calc(var(--iced-matcha-quantity) * 160);
+  --hot-matcha-quantity: 0;
+  --hot-matcha-total: calc(var(--hot-matcha-quantity) * 150);
+  --strawberry-matcha-quantity: 0;
+  --strawberry-matcha-total: calc(var(--strawberry-matcha-quantity) * 180);
+  --coconut-matcha-quantity: 0;
+  --coconut-matcha-total: calc(var(--coconut-matcha-quantity) * 180);
+  --vanilla-matcha-quantity: 0;
+  --vanilla-matcha-total: calc(var(--vanilla-matcha-quantity) * 170);
+  --matcha-frappe-quantity: 0;
+  --matcha-frappe-total: calc(var(--matcha-frappe-quantity) * 190);
+  --pepsi-quantity: 0;
+  --pepsi-total: calc(var(--pepsi-quantity) * 40);
+  --diet-pepsi-quantity: 0;
+  --diet-pepsi-total: calc(var(--diet-pepsi-quantity) * 40);
+  --7up-quantity: 0;
+  --7up-total: calc(var(--7up-quantity) * 40);
+  --7up-zero-quantity: 0;
+  --7up-zero-total: calc(var(--7up-zero-quantity) * 40);
+  --fanta-quantity: 0;
+  --fanta-total: calc(var(--fanta-quantity) * 40);
+  --mirinda-quantity: 0;
+  --mirinda-total: calc(var(--mirinda-quantity) * 40);
+  --red-bull-quantity: 0;
+  --red-bull-total: calc(var(--red-bull-quantity) * 95);
+  --red-bull-sugarfree-quantity: 0;
+  --red-bull-sugarfree-total: calc(var(--red-bull-sugarfree-quantity) * 95);
+  --red-bull-watermelon-quantity: 0;
+  --red-bull-watermelon-total: calc(var(--red-bull-watermelon-quantity) * 105);
+  --grape-quantity: 0;
+  --grape-total: calc(var(--grape-quantity) * 85);
+  --lemon-mint-quantity: 0;
+  --lemon-mint-total: calc(var(--lemon-mint-quantity) * 75);
+  --pomegranate-quantity: 0;
+  --pomegranate-total: calc(var(--pomegranate-quantity) * 110);
+  --mango-quantity: 0;
+  --mango-total: calc(var(--mango-quantity) * 95);
+  --orange-quantity: 0;
+  --orange-total: calc(var(--orange-quantity) * 90);
+  --strawberry-quantity: 0;
+  --strawberry-total: calc(var(--strawberry-quantity) * 95);
+  --guava-quantity: 0;
+  --guava-total: calc(var(--guava-quantity) * 85);
+  --watermelon-quantity: 0;
+  --watermelon-total: calc(var(--watermelon-quantity) * 75);
+  --tiramisu-quantity: 0;
+  --tiramisu-total: calc(var(--tiramisu-quantity) * 135);
+  --chocolate-cake-quantity: 0;
+  --chocolate-cake-total: calc(var(--chocolate-cake-quantity) * 125);
+  --cookie-quantity: 0;
+  --cookie-total: calc(var(--cookie-quantity) * 65);
+  --cheesecake-quantity: 0;
+  --cheesecake-total: calc(var(--cheesecake-quantity) * 145);
+  --brownie-quantity: 0;
+  --brownie-total: calc(var(--brownie-quantity) * 110);
+  --waffle-quantity: 0;
+  --waffle-total: calc(var(--waffle-quantity) * 150);
+  --order-subtotal: calc(
+    var(--lentil-soup-total) +
+    var(--vegetable-barley-soup-total) +
+    var(--mushroom-soup-total) +
+    var(--chicken-soup-total) +
+    var(--shrimp-soup-total) +
+    var(--tomato-soup-total) +
+    var(--kofta-total) +
+    var(--kebab-total) +
+    var(--kofta-halabi-total) +
+    var(--mixed-grill-total) +
+    var(--lamb-chops-total) +
+    var(--lamb-tarb-total) +
+    var(--sausage-total) +
+    var(--veal-steak-total) +
+    var(--grilled-chicken-breast-total) +
+    var(--grilled-chicken-fillet-total) +
+    var(--shish-tawook-total) +
+    var(--half-chicken-total) +
+    var(--chicken-shawarma-total) +
+    var(--fried-shrimp-total) +
+    var(--grilled-shrimp-total) +
+    var(--butterfly-shrimp-total) +
+    var(--garlic-shrimp-total) +
+    var(--shrimp-tajin-total) +
+    var(--espresso-total) +
+    var(--double-espresso-total) +
+    var(--americano-total) +
+    var(--cappuccino-total) +
+    var(--latte-total) +
+    var(--flat-white-total) +
+    var(--spanish-latte-total) +
+    var(--caramel-macchiato-total) +
+    var(--iced-coffee-total) +
+    var(--coffee-frappe-total) +
+    var(--iced-matcha-total) +
+    var(--hot-matcha-total) +
+    var(--strawberry-matcha-total) +
+    var(--coconut-matcha-total) +
+    var(--vanilla-matcha-total) +
+    var(--matcha-frappe-total) +
+    var(--pepsi-total) +
+    var(--diet-pepsi-total) +
+    var(--7up-total) +
+    var(--7up-zero-total) +
+    var(--fanta-total) +
+    var(--mirinda-total) +
+    var(--red-bull-total) +
+    var(--red-bull-sugarfree-total) +
+    var(--red-bull-watermelon-total) +
+    var(--grape-total) +
+    var(--lemon-mint-total) +
+    var(--pomegranate-total) +
+    var(--mango-total) +
+    var(--orange-total) +
+    var(--strawberry-total) +
+    var(--guava-total) +
+    var(--watermelon-total) +
+    var(--tiramisu-total) +
+    var(--chocolate-cake-total) +
+    var(--cookie-total) +
+    var(--cheesecake-total) +
+    var(--brownie-total) +
+    var(--waffle-total)
+  );
+  --order-item-count: calc(
+    var(--lentil-soup-quantity) +
+    var(--vegetable-barley-soup-quantity) +
+    var(--mushroom-soup-quantity) +
+    var(--chicken-soup-quantity) +
+    var(--shrimp-soup-quantity) +
+    var(--tomato-soup-quantity) +
+    var(--kofta-quantity) +
+    var(--kebab-quantity) +
+    var(--kofta-halabi-quantity) +
+    var(--mixed-grill-quantity) +
+    var(--lamb-chops-quantity) +
+    var(--lamb-tarb-quantity) +
+    var(--sausage-quantity) +
+    var(--veal-steak-quantity) +
+    var(--grilled-chicken-breast-quantity) +
+    var(--grilled-chicken-fillet-quantity) +
+    var(--shish-tawook-quantity) +
+    var(--half-chicken-quantity) +
+    var(--chicken-shawarma-quantity) +
+    var(--fried-shrimp-quantity) +
+    var(--grilled-shrimp-quantity) +
+    var(--butterfly-shrimp-quantity) +
+    var(--garlic-shrimp-quantity) +
+    var(--shrimp-tajin-quantity) +
+    var(--espresso-quantity) +
+    var(--double-espresso-quantity) +
+    var(--americano-quantity) +
+    var(--cappuccino-quantity) +
+    var(--latte-quantity) +
+    var(--flat-white-quantity) +
+    var(--spanish-latte-quantity) +
+    var(--caramel-macchiato-quantity) +
+    var(--iced-coffee-quantity) +
+    var(--coffee-frappe-quantity) +
+    var(--iced-matcha-quantity) +
+    var(--hot-matcha-quantity) +
+    var(--strawberry-matcha-quantity) +
+    var(--coconut-matcha-quantity) +
+    var(--vanilla-matcha-quantity) +
+    var(--matcha-frappe-quantity) +
+    var(--pepsi-quantity) +
+    var(--diet-pepsi-quantity) +
+    var(--7up-quantity) +
+    var(--7up-zero-quantity) +
+    var(--fanta-quantity) +
+    var(--mirinda-quantity) +
+    var(--red-bull-quantity) +
+    var(--red-bull-sugarfree-quantity) +
+    var(--red-bull-watermelon-quantity) +
+    var(--grape-quantity) +
+    var(--lemon-mint-quantity) +
+    var(--pomegranate-quantity) +
+    var(--mango-quantity) +
+    var(--orange-quantity) +
+    var(--strawberry-quantity) +
+    var(--guava-quantity) +
+    var(--watermelon-quantity) +
+    var(--tiramisu-quantity) +
+    var(--chocolate-cake-quantity) +
+    var(--cookie-quantity) +
+    var(--cheesecake-quantity) +
+    var(--brownie-quantity) +
+    var(--waffle-quantity)
+  );
+  --discount-10-on: min(1, max(0, calc((var(--order-subtotal) - 1000) * 1000)));
+  --discount-50-on: min(1, max(0, calc((var(--order-subtotal) - 10000) * 1000)));
+  --discount-rate: calc(0.1 * var(--discount-10-on) + 0.4 * var(--discount-50-on));
+  --discount-percent: round(nearest, calc(var(--discount-rate) * 100), 1);
+  --discount-amount: round(nearest, calc(var(--order-subtotal) * var(--discount-rate)), 1);
+  --order-total: calc(var(--order-subtotal) - var(--discount-amount));
+
+  &:has(#cart-open:checked) #cart {
+    display: block;
+  }
+
+  &:has(#quantity-lentil-soup > :nth-child(2):checked) {
+    --lentil-soup-quantity: 1;
+  }
+
+  &:has(#quantity-lentil-soup > :nth-child(3):checked) {
+    --lentil-soup-quantity: 2;
+  }
+
+  &:has(#quantity-lentil-soup > :nth-child(4):checked) {
+    --lentil-soup-quantity: 3;
+  }
+
+  &:has(#quantity-lentil-soup > :nth-child(5):checked) {
+    --lentil-soup-quantity: 4;
+  }
+
+  &:has(#quantity-lentil-soup > :nth-child(6):checked) {
+    --lentil-soup-quantity: 5;
+  }
+
+  &:has(#quantity-lentil-soup > :nth-child(n+2):checked) .order-row-lentil-soup {
+    display: grid;
+  }
+
+  &:has(#quantity-vegetable-barley-soup > :nth-child(2):checked) {
+    --vegetable-barley-soup-quantity: 1;
+  }
+
+  &:has(#quantity-vegetable-barley-soup > :nth-child(3):checked) {
+    --vegetable-barley-soup-quantity: 2;
+  }
+
+  &:has(#quantity-vegetable-barley-soup > :nth-child(4):checked) {
+    --vegetable-barley-soup-quantity: 3;
+  }
+
+  &:has(#quantity-vegetable-barley-soup > :nth-child(5):checked) {
+    --vegetable-barley-soup-quantity: 4;
+  }
+
+  &:has(#quantity-vegetable-barley-soup > :nth-child(6):checked) {
+    --vegetable-barley-soup-quantity: 5;
+  }
+
+  &:has(#quantity-vegetable-barley-soup > :nth-child(n+2):checked) .order-row-vegetable-barley-soup {
+    display: grid;
+  }
+
+  &:has(#quantity-mushroom-soup > :nth-child(2):checked) {
+    --mushroom-soup-quantity: 1;
+  }
+
+  &:has(#quantity-mushroom-soup > :nth-child(3):checked) {
+    --mushroom-soup-quantity: 2;
+  }
+
+  &:has(#quantity-mushroom-soup > :nth-child(4):checked) {
+    --mushroom-soup-quantity: 3;
+  }
+
+  &:has(#quantity-mushroom-soup > :nth-child(5):checked) {
+    --mushroom-soup-quantity: 4;
+  }
+
+  &:has(#quantity-mushroom-soup > :nth-child(6):checked) {
+    --mushroom-soup-quantity: 5;
+  }
+
+  &:has(#quantity-mushroom-soup > :nth-child(n+2):checked) .order-row-mushroom-soup {
+    display: grid;
+  }
+
+  &:has(#quantity-chicken-soup > :nth-child(2):checked) {
+    --chicken-soup-quantity: 1;
+  }
+
+  &:has(#quantity-chicken-soup > :nth-child(3):checked) {
+    --chicken-soup-quantity: 2;
+  }
+
+  &:has(#quantity-chicken-soup > :nth-child(4):checked) {
+    --chicken-soup-quantity: 3;
+  }
+
+  &:has(#quantity-chicken-soup > :nth-child(5):checked) {
+    --chicken-soup-quantity: 4;
+  }
+
+  &:has(#quantity-chicken-soup > :nth-child(6):checked) {
+    --chicken-soup-quantity: 5;
+  }
+
+  &:has(#quantity-chicken-soup > :nth-child(n+2):checked) .order-row-chicken-soup {
+    display: grid;
+  }
+
+  &:has(#quantity-shrimp-soup > :nth-child(2):checked) {
+    --shrimp-soup-quantity: 1;
+  }
+
+  &:has(#quantity-shrimp-soup > :nth-child(3):checked) {
+    --shrimp-soup-quantity: 2;
+  }
+
+  &:has(#quantity-shrimp-soup > :nth-child(4):checked) {
+    --shrimp-soup-quantity: 3;
+  }
+
+  &:has(#quantity-shrimp-soup > :nth-child(5):checked) {
+    --shrimp-soup-quantity: 4;
+  }
+
+  &:has(#quantity-shrimp-soup > :nth-child(6):checked) {
+    --shrimp-soup-quantity: 5;
+  }
+
+  &:has(#quantity-shrimp-soup > :nth-child(n+2):checked) .order-row-shrimp-soup {
+    display: grid;
+  }
+
+  &:has(#quantity-tomato-soup > :nth-child(2):checked) {
+    --tomato-soup-quantity: 1;
+  }
+
+  &:has(#quantity-tomato-soup > :nth-child(3):checked) {
+    --tomato-soup-quantity: 2;
+  }
+
+  &:has(#quantity-tomato-soup > :nth-child(4):checked) {
+    --tomato-soup-quantity: 3;
+  }
+
+  &:has(#quantity-tomato-soup > :nth-child(5):checked) {
+    --tomato-soup-quantity: 4;
+  }
+
+  &:has(#quantity-tomato-soup > :nth-child(6):checked) {
+    --tomato-soup-quantity: 5;
+  }
+
+  &:has(#quantity-tomato-soup > :nth-child(n+2):checked) .order-row-tomato-soup {
+    display: grid;
+  }
+
+  &:has(#quantity-kofta > :nth-child(2):checked) {
+    --kofta-quantity: 1;
+  }
+
+  &:has(#quantity-kofta > :nth-child(3):checked) {
+    --kofta-quantity: 2;
+  }
+
+  &:has(#quantity-kofta > :nth-child(4):checked) {
+    --kofta-quantity: 3;
+  }
+
+  &:has(#quantity-kofta > :nth-child(5):checked) {
+    --kofta-quantity: 4;
+  }
+
+  &:has(#quantity-kofta > :nth-child(6):checked) {
+    --kofta-quantity: 5;
+  }
+
+  &:has(#quantity-kofta > :nth-child(n+2):checked) .order-row-kofta {
+    display: grid;
+  }
+
+  &:has(#quantity-kebab > :nth-child(2):checked) {
+    --kebab-quantity: 1;
+  }
+
+  &:has(#quantity-kebab > :nth-child(3):checked) {
+    --kebab-quantity: 2;
+  }
+
+  &:has(#quantity-kebab > :nth-child(4):checked) {
+    --kebab-quantity: 3;
+  }
+
+  &:has(#quantity-kebab > :nth-child(5):checked) {
+    --kebab-quantity: 4;
+  }
+
+  &:has(#quantity-kebab > :nth-child(6):checked) {
+    --kebab-quantity: 5;
+  }
+
+  &:has(#quantity-kebab > :nth-child(n+2):checked) .order-row-kebab {
+    display: grid;
+  }
+
+  &:has(#quantity-kofta-halabi > :nth-child(2):checked) {
+    --kofta-halabi-quantity: 1;
+  }
+
+  &:has(#quantity-kofta-halabi > :nth-child(3):checked) {
+    --kofta-halabi-quantity: 2;
+  }
+
+  &:has(#quantity-kofta-halabi > :nth-child(4):checked) {
+    --kofta-halabi-quantity: 3;
+  }
+
+  &:has(#quantity-kofta-halabi > :nth-child(5):checked) {
+    --kofta-halabi-quantity: 4;
+  }
+
+  &:has(#quantity-kofta-halabi > :nth-child(6):checked) {
+    --kofta-halabi-quantity: 5;
+  }
+
+  &:has(#quantity-kofta-halabi > :nth-child(n+2):checked) .order-row-kofta-halabi {
+    display: grid;
+  }
+
+  &:has(#quantity-mixed-grill > :nth-child(2):checked) {
+    --mixed-grill-quantity: 1;
+  }
+
+  &:has(#quantity-mixed-grill > :nth-child(3):checked) {
+    --mixed-grill-quantity: 2;
+  }
+
+  &:has(#quantity-mixed-grill > :nth-child(4):checked) {
+    --mixed-grill-quantity: 3;
+  }
+
+  &:has(#quantity-mixed-grill > :nth-child(5):checked) {
+    --mixed-grill-quantity: 4;
+  }
+
+  &:has(#quantity-mixed-grill > :nth-child(6):checked) {
+    --mixed-grill-quantity: 5;
+  }
+
+  &:has(#quantity-mixed-grill > :nth-child(n+2):checked) .order-row-mixed-grill {
+    display: grid;
+  }
+
+  &:has(#quantity-lamb-chops > :nth-child(2):checked) {
+    --lamb-chops-quantity: 1;
+  }
+
+  &:has(#quantity-lamb-chops > :nth-child(3):checked) {
+    --lamb-chops-quantity: 2;
+  }
+
+  &:has(#quantity-lamb-chops > :nth-child(4):checked) {
+    --lamb-chops-quantity: 3;
+  }
+
+  &:has(#quantity-lamb-chops > :nth-child(5):checked) {
+    --lamb-chops-quantity: 4;
+  }
+
+  &:has(#quantity-lamb-chops > :nth-child(6):checked) {
+    --lamb-chops-quantity: 5;
+  }
+
+  &:has(#quantity-lamb-chops > :nth-child(n+2):checked) .order-row-lamb-chops {
+    display: grid;
+  }
+
+  &:has(#quantity-lamb-tarb > :nth-child(2):checked) {
+    --lamb-tarb-quantity: 1;
+  }
+
+  &:has(#quantity-lamb-tarb > :nth-child(3):checked) {
+    --lamb-tarb-quantity: 2;
+  }
+
+  &:has(#quantity-lamb-tarb > :nth-child(4):checked) {
+    --lamb-tarb-quantity: 3;
+  }
+
+  &:has(#quantity-lamb-tarb > :nth-child(5):checked) {
+    --lamb-tarb-quantity: 4;
+  }
+
+  &:has(#quantity-lamb-tarb > :nth-child(6):checked) {
+    --lamb-tarb-quantity: 5;
+  }
+
+  &:has(#quantity-lamb-tarb > :nth-child(n+2):checked) .order-row-lamb-tarb {
+    display: grid;
+  }
+
+  &:has(#quantity-sausage > :nth-child(2):checked) {
+    --sausage-quantity: 1;
+  }
+
+  &:has(#quantity-sausage > :nth-child(3):checked) {
+    --sausage-quantity: 2;
+  }
+
+  &:has(#quantity-sausage > :nth-child(4):checked) {
+    --sausage-quantity: 3;
+  }
+
+  &:has(#quantity-sausage > :nth-child(5):checked) {
+    --sausage-quantity: 4;
+  }
+
+  &:has(#quantity-sausage > :nth-child(6):checked) {
+    --sausage-quantity: 5;
+  }
+
+  &:has(#quantity-sausage > :nth-child(n+2):checked) .order-row-sausage {
+    display: grid;
+  }
+
+  &:has(#quantity-veal-steak > :nth-child(2):checked) {
+    --veal-steak-quantity: 1;
+  }
+
+  &:has(#quantity-veal-steak > :nth-child(3):checked) {
+    --veal-steak-quantity: 2;
+  }
+
+  &:has(#quantity-veal-steak > :nth-child(4):checked) {
+    --veal-steak-quantity: 3;
+  }
+
+  &:has(#quantity-veal-steak > :nth-child(5):checked) {
+    --veal-steak-quantity: 4;
+  }
+
+  &:has(#quantity-veal-steak > :nth-child(6):checked) {
+    --veal-steak-quantity: 5;
+  }
+
+  &:has(#quantity-veal-steak > :nth-child(n+2):checked) .order-row-veal-steak {
+    display: grid;
+  }
+
+  &:has(#quantity-grilled-chicken-breast > :nth-child(2):checked) {
+    --grilled-chicken-breast-quantity: 1;
+  }
+
+  &:has(#quantity-grilled-chicken-breast > :nth-child(3):checked) {
+    --grilled-chicken-breast-quantity: 2;
+  }
+
+  &:has(#quantity-grilled-chicken-breast > :nth-child(4):checked) {
+    --grilled-chicken-breast-quantity: 3;
+  }
+
+  &:has(#quantity-grilled-chicken-breast > :nth-child(5):checked) {
+    --grilled-chicken-breast-quantity: 4;
+  }
+
+  &:has(#quantity-grilled-chicken-breast > :nth-child(6):checked) {
+    --grilled-chicken-breast-quantity: 5;
+  }
+
+  &:has(#quantity-grilled-chicken-breast > :nth-child(n+2):checked) .order-row-grilled-chicken-breast {
+    display: grid;
+  }
+
+  &:has(#quantity-grilled-chicken-fillet > :nth-child(2):checked) {
+    --grilled-chicken-fillet-quantity: 1;
+  }
+
+  &:has(#quantity-grilled-chicken-fillet > :nth-child(3):checked) {
+    --grilled-chicken-fillet-quantity: 2;
+  }
+
+  &:has(#quantity-grilled-chicken-fillet > :nth-child(4):checked) {
+    --grilled-chicken-fillet-quantity: 3;
+  }
+
+  &:has(#quantity-grilled-chicken-fillet > :nth-child(5):checked) {
+    --grilled-chicken-fillet-quantity: 4;
+  }
+
+  &:has(#quantity-grilled-chicken-fillet > :nth-child(6):checked) {
+    --grilled-chicken-fillet-quantity: 5;
+  }
+
+  &:has(#quantity-grilled-chicken-fillet > :nth-child(n+2):checked) .order-row-grilled-chicken-fillet {
+    display: grid;
+  }
+
+  &:has(#quantity-shish-tawook > :nth-child(2):checked) {
+    --shish-tawook-quantity: 1;
+  }
+
+  &:has(#quantity-shish-tawook > :nth-child(3):checked) {
+    --shish-tawook-quantity: 2;
+  }
+
+  &:has(#quantity-shish-tawook > :nth-child(4):checked) {
+    --shish-tawook-quantity: 3;
+  }
+
+  &:has(#quantity-shish-tawook > :nth-child(5):checked) {
+    --shish-tawook-quantity: 4;
+  }
+
+  &:has(#quantity-shish-tawook > :nth-child(6):checked) {
+    --shish-tawook-quantity: 5;
+  }
+
+  &:has(#quantity-shish-tawook > :nth-child(n+2):checked) .order-row-shish-tawook {
+    display: grid;
+  }
+
+  &:has(#quantity-half-chicken > :nth-child(2):checked) {
+    --half-chicken-quantity: 1;
+  }
+
+  &:has(#quantity-half-chicken > :nth-child(3):checked) {
+    --half-chicken-quantity: 2;
+  }
+
+  &:has(#quantity-half-chicken > :nth-child(4):checked) {
+    --half-chicken-quantity: 3;
+  }
+
+  &:has(#quantity-half-chicken > :nth-child(5):checked) {
+    --half-chicken-quantity: 4;
+  }
+
+  &:has(#quantity-half-chicken > :nth-child(6):checked) {
+    --half-chicken-quantity: 5;
+  }
+
+  &:has(#quantity-half-chicken > :nth-child(n+2):checked) .order-row-half-chicken {
+    display: grid;
+  }
+
+  &:has(#quantity-chicken-shawarma > :nth-child(2):checked) {
+    --chicken-shawarma-quantity: 1;
+  }
+
+  &:has(#quantity-chicken-shawarma > :nth-child(3):checked) {
+    --chicken-shawarma-quantity: 2;
+  }
+
+  &:has(#quantity-chicken-shawarma > :nth-child(4):checked) {
+    --chicken-shawarma-quantity: 3;
+  }
+
+  &:has(#quantity-chicken-shawarma > :nth-child(5):checked) {
+    --chicken-shawarma-quantity: 4;
+  }
+
+  &:has(#quantity-chicken-shawarma > :nth-child(6):checked) {
+    --chicken-shawarma-quantity: 5;
+  }
+
+  &:has(#quantity-chicken-shawarma > :nth-child(n+2):checked) .order-row-chicken-shawarma {
+    display: grid;
+  }
+
+  &:has(#quantity-fried-shrimp > :nth-child(2):checked) {
+    --fried-shrimp-quantity: 1;
+  }
+
+  &:has(#quantity-fried-shrimp > :nth-child(3):checked) {
+    --fried-shrimp-quantity: 2;
+  }
+
+  &:has(#quantity-fried-shrimp > :nth-child(4):checked) {
+    --fried-shrimp-quantity: 3;
+  }
+
+  &:has(#quantity-fried-shrimp > :nth-child(5):checked) {
+    --fried-shrimp-quantity: 4;
+  }
+
+  &:has(#quantity-fried-shrimp > :nth-child(6):checked) {
+    --fried-shrimp-quantity: 5;
+  }
+
+  &:has(#quantity-fried-shrimp > :nth-child(n+2):checked) .order-row-fried-shrimp {
+    display: grid;
+  }
+
+  &:has(#quantity-grilled-shrimp > :nth-child(2):checked) {
+    --grilled-shrimp-quantity: 1;
+  }
+
+  &:has(#quantity-grilled-shrimp > :nth-child(3):checked) {
+    --grilled-shrimp-quantity: 2;
+  }
+
+  &:has(#quantity-grilled-shrimp > :nth-child(4):checked) {
+    --grilled-shrimp-quantity: 3;
+  }
+
+  &:has(#quantity-grilled-shrimp > :nth-child(5):checked) {
+    --grilled-shrimp-quantity: 4;
+  }
+
+  &:has(#quantity-grilled-shrimp > :nth-child(6):checked) {
+    --grilled-shrimp-quantity: 5;
+  }
+
+  &:has(#quantity-grilled-shrimp > :nth-child(n+2):checked) .order-row-grilled-shrimp {
+    display: grid;
+  }
+
+  &:has(#quantity-butterfly-shrimp > :nth-child(2):checked) {
+    --butterfly-shrimp-quantity: 1;
+  }
+
+  &:has(#quantity-butterfly-shrimp > :nth-child(3):checked) {
+    --butterfly-shrimp-quantity: 2;
+  }
+
+  &:has(#quantity-butterfly-shrimp > :nth-child(4):checked) {
+    --butterfly-shrimp-quantity: 3;
+  }
+
+  &:has(#quantity-butterfly-shrimp > :nth-child(5):checked) {
+    --butterfly-shrimp-quantity: 4;
+  }
+
+  &:has(#quantity-butterfly-shrimp > :nth-child(6):checked) {
+    --butterfly-shrimp-quantity: 5;
+  }
+
+  &:has(#quantity-butterfly-shrimp > :nth-child(n+2):checked) .order-row-butterfly-shrimp {
+    display: grid;
+  }
+
+  &:has(#quantity-garlic-shrimp > :nth-child(2):checked) {
+    --garlic-shrimp-quantity: 1;
+  }
+
+  &:has(#quantity-garlic-shrimp > :nth-child(3):checked) {
+    --garlic-shrimp-quantity: 2;
+  }
+
+  &:has(#quantity-garlic-shrimp > :nth-child(4):checked) {
+    --garlic-shrimp-quantity: 3;
+  }
+
+  &:has(#quantity-garlic-shrimp > :nth-child(5):checked) {
+    --garlic-shrimp-quantity: 4;
+  }
+
+  &:has(#quantity-garlic-shrimp > :nth-child(6):checked) {
+    --garlic-shrimp-quantity: 5;
+  }
+
+  &:has(#quantity-garlic-shrimp > :nth-child(n+2):checked) .order-row-garlic-shrimp {
+    display: grid;
+  }
+
+  &:has(#quantity-shrimp-tajin > :nth-child(2):checked) {
+    --shrimp-tajin-quantity: 1;
+  }
+
+  &:has(#quantity-shrimp-tajin > :nth-child(3):checked) {
+    --shrimp-tajin-quantity: 2;
+  }
+
+  &:has(#quantity-shrimp-tajin > :nth-child(4):checked) {
+    --shrimp-tajin-quantity: 3;
+  }
+
+  &:has(#quantity-shrimp-tajin > :nth-child(5):checked) {
+    --shrimp-tajin-quantity: 4;
+  }
+
+  &:has(#quantity-shrimp-tajin > :nth-child(6):checked) {
+    --shrimp-tajin-quantity: 5;
+  }
+
+  &:has(#quantity-shrimp-tajin > :nth-child(n+2):checked) .order-row-shrimp-tajin {
+    display: grid;
+  }
+
+  &:has(#quantity-espresso > :nth-child(2):checked) {
+    --espresso-quantity: 1;
+  }
+
+  &:has(#quantity-espresso > :nth-child(3):checked) {
+    --espresso-quantity: 2;
+  }
+
+  &:has(#quantity-espresso > :nth-child(4):checked) {
+    --espresso-quantity: 3;
+  }
+
+  &:has(#quantity-espresso > :nth-child(5):checked) {
+    --espresso-quantity: 4;
+  }
+
+  &:has(#quantity-espresso > :nth-child(6):checked) {
+    --espresso-quantity: 5;
+  }
+
+  &:has(#quantity-espresso > :nth-child(n+2):checked) .order-row-espresso {
+    display: grid;
+  }
+
+  &:has(#quantity-double-espresso > :nth-child(2):checked) {
+    --double-espresso-quantity: 1;
+  }
+
+  &:has(#quantity-double-espresso > :nth-child(3):checked) {
+    --double-espresso-quantity: 2;
+  }
+
+  &:has(#quantity-double-espresso > :nth-child(4):checked) {
+    --double-espresso-quantity: 3;
+  }
+
+  &:has(#quantity-double-espresso > :nth-child(5):checked) {
+    --double-espresso-quantity: 4;
+  }
+
+  &:has(#quantity-double-espresso > :nth-child(6):checked) {
+    --double-espresso-quantity: 5;
+  }
+
+  &:has(#quantity-double-espresso > :nth-child(n+2):checked) .order-row-double-espresso {
+    display: grid;
+  }
+
+  &:has(#quantity-americano > :nth-child(2):checked) {
+    --americano-quantity: 1;
+  }
+
+  &:has(#quantity-americano > :nth-child(3):checked) {
+    --americano-quantity: 2;
+  }
+
+  &:has(#quantity-americano > :nth-child(4):checked) {
+    --americano-quantity: 3;
+  }
+
+  &:has(#quantity-americano > :nth-child(5):checked) {
+    --americano-quantity: 4;
+  }
+
+  &:has(#quantity-americano > :nth-child(6):checked) {
+    --americano-quantity: 5;
+  }
+
+  &:has(#quantity-americano > :nth-child(n+2):checked) .order-row-americano {
+    display: grid;
+  }
+
+  &:has(#quantity-cappuccino > :nth-child(2):checked) {
+    --cappuccino-quantity: 1;
+  }
+
+  &:has(#quantity-cappuccino > :nth-child(3):checked) {
+    --cappuccino-quantity: 2;
+  }
+
+  &:has(#quantity-cappuccino > :nth-child(4):checked) {
+    --cappuccino-quantity: 3;
+  }
+
+  &:has(#quantity-cappuccino > :nth-child(5):checked) {
+    --cappuccino-quantity: 4;
+  }
+
+  &:has(#quantity-cappuccino > :nth-child(6):checked) {
+    --cappuccino-quantity: 5;
+  }
+
+  &:has(#quantity-cappuccino > :nth-child(n+2):checked) .order-row-cappuccino {
+    display: grid;
+  }
+
+  &:has(#quantity-latte > :nth-child(2):checked) {
+    --latte-quantity: 1;
+  }
+
+  &:has(#quantity-latte > :nth-child(3):checked) {
+    --latte-quantity: 2;
+  }
+
+  &:has(#quantity-latte > :nth-child(4):checked) {
+    --latte-quantity: 3;
+  }
+
+  &:has(#quantity-latte > :nth-child(5):checked) {
+    --latte-quantity: 4;
+  }
+
+  &:has(#quantity-latte > :nth-child(6):checked) {
+    --latte-quantity: 5;
+  }
+
+  &:has(#quantity-latte > :nth-child(n+2):checked) .order-row-latte {
+    display: grid;
+  }
+
+  &:has(#quantity-flat-white > :nth-child(2):checked) {
+    --flat-white-quantity: 1;
+  }
+
+  &:has(#quantity-flat-white > :nth-child(3):checked) {
+    --flat-white-quantity: 2;
+  }
+
+  &:has(#quantity-flat-white > :nth-child(4):checked) {
+    --flat-white-quantity: 3;
+  }
+
+  &:has(#quantity-flat-white > :nth-child(5):checked) {
+    --flat-white-quantity: 4;
+  }
+
+  &:has(#quantity-flat-white > :nth-child(6):checked) {
+    --flat-white-quantity: 5;
+  }
+
+  &:has(#quantity-flat-white > :nth-child(n+2):checked) .order-row-flat-white {
+    display: grid;
+  }
+
+  &:has(#quantity-spanish-latte > :nth-child(2):checked) {
+    --spanish-latte-quantity: 1;
+  }
+
+  &:has(#quantity-spanish-latte > :nth-child(3):checked) {
+    --spanish-latte-quantity: 2;
+  }
+
+  &:has(#quantity-spanish-latte > :nth-child(4):checked) {
+    --spanish-latte-quantity: 3;
+  }
+
+  &:has(#quantity-spanish-latte > :nth-child(5):checked) {
+    --spanish-latte-quantity: 4;
+  }
+
+  &:has(#quantity-spanish-latte > :nth-child(6):checked) {
+    --spanish-latte-quantity: 5;
+  }
+
+  &:has(#quantity-spanish-latte > :nth-child(n+2):checked) .order-row-spanish-latte {
+    display: grid;
+  }
+
+  &:has(#quantity-caramel-macchiato > :nth-child(2):checked) {
+    --caramel-macchiato-quantity: 1;
+  }
+
+  &:has(#quantity-caramel-macchiato > :nth-child(3):checked) {
+    --caramel-macchiato-quantity: 2;
+  }
+
+  &:has(#quantity-caramel-macchiato > :nth-child(4):checked) {
+    --caramel-macchiato-quantity: 3;
+  }
+
+  &:has(#quantity-caramel-macchiato > :nth-child(5):checked) {
+    --caramel-macchiato-quantity: 4;
+  }
+
+  &:has(#quantity-caramel-macchiato > :nth-child(6):checked) {
+    --caramel-macchiato-quantity: 5;
+  }
+
+  &:has(#quantity-caramel-macchiato > :nth-child(n+2):checked) .order-row-caramel-macchiato {
+    display: grid;
+  }
+
+  &:has(#quantity-iced-coffee > :nth-child(2):checked) {
+    --iced-coffee-quantity: 1;
+  }
+
+  &:has(#quantity-iced-coffee > :nth-child(3):checked) {
+    --iced-coffee-quantity: 2;
+  }
+
+  &:has(#quantity-iced-coffee > :nth-child(4):checked) {
+    --iced-coffee-quantity: 3;
+  }
+
+  &:has(#quantity-iced-coffee > :nth-child(5):checked) {
+    --iced-coffee-quantity: 4;
+  }
+
+  &:has(#quantity-iced-coffee > :nth-child(6):checked) {
+    --iced-coffee-quantity: 5;
+  }
+
+  &:has(#quantity-iced-coffee > :nth-child(n+2):checked) .order-row-iced-coffee {
+    display: grid;
+  }
+
+  &:has(#quantity-coffee-frappe > :nth-child(2):checked) {
+    --coffee-frappe-quantity: 1;
+  }
+
+  &:has(#quantity-coffee-frappe > :nth-child(3):checked) {
+    --coffee-frappe-quantity: 2;
+  }
+
+  &:has(#quantity-coffee-frappe > :nth-child(4):checked) {
+    --coffee-frappe-quantity: 3;
+  }
+
+  &:has(#quantity-coffee-frappe > :nth-child(5):checked) {
+    --coffee-frappe-quantity: 4;
+  }
+
+  &:has(#quantity-coffee-frappe > :nth-child(6):checked) {
+    --coffee-frappe-quantity: 5;
+  }
+
+  &:has(#quantity-coffee-frappe > :nth-child(n+2):checked) .order-row-coffee-frappe {
+    display: grid;
+  }
+
+  &:has(#quantity-iced-matcha > :nth-child(2):checked) {
+    --iced-matcha-quantity: 1;
+  }
+
+  &:has(#quantity-iced-matcha > :nth-child(3):checked) {
+    --iced-matcha-quantity: 2;
+  }
+
+  &:has(#quantity-iced-matcha > :nth-child(4):checked) {
+    --iced-matcha-quantity: 3;
+  }
+
+  &:has(#quantity-iced-matcha > :nth-child(5):checked) {
+    --iced-matcha-quantity: 4;
+  }
+
+  &:has(#quantity-iced-matcha > :nth-child(6):checked) {
+    --iced-matcha-quantity: 5;
+  }
+
+  &:has(#quantity-iced-matcha > :nth-child(n+2):checked) .order-row-iced-matcha {
+    display: grid;
+  }
+
+  &:has(#quantity-hot-matcha > :nth-child(2):checked) {
+    --hot-matcha-quantity: 1;
+  }
+
+  &:has(#quantity-hot-matcha > :nth-child(3):checked) {
+    --hot-matcha-quantity: 2;
+  }
+
+  &:has(#quantity-hot-matcha > :nth-child(4):checked) {
+    --hot-matcha-quantity: 3;
+  }
+
+  &:has(#quantity-hot-matcha > :nth-child(5):checked) {
+    --hot-matcha-quantity: 4;
+  }
+
+  &:has(#quantity-hot-matcha > :nth-child(6):checked) {
+    --hot-matcha-quantity: 5;
+  }
+
+  &:has(#quantity-hot-matcha > :nth-child(n+2):checked) .order-row-hot-matcha {
+    display: grid;
+  }
+
+  &:has(#quantity-strawberry-matcha > :nth-child(2):checked) {
+    --strawberry-matcha-quantity: 1;
+  }
+
+  &:has(#quantity-strawberry-matcha > :nth-child(3):checked) {
+    --strawberry-matcha-quantity: 2;
+  }
+
+  &:has(#quantity-strawberry-matcha > :nth-child(4):checked) {
+    --strawberry-matcha-quantity: 3;
+  }
+
+  &:has(#quantity-strawberry-matcha > :nth-child(5):checked) {
+    --strawberry-matcha-quantity: 4;
+  }
+
+  &:has(#quantity-strawberry-matcha > :nth-child(6):checked) {
+    --strawberry-matcha-quantity: 5;
+  }
+
+  &:has(#quantity-strawberry-matcha > :nth-child(n+2):checked) .order-row-strawberry-matcha {
+    display: grid;
+  }
+
+  &:has(#quantity-coconut-matcha > :nth-child(2):checked) {
+    --coconut-matcha-quantity: 1;
+  }
+
+  &:has(#quantity-coconut-matcha > :nth-child(3):checked) {
+    --coconut-matcha-quantity: 2;
+  }
+
+  &:has(#quantity-coconut-matcha > :nth-child(4):checked) {
+    --coconut-matcha-quantity: 3;
+  }
+
+  &:has(#quantity-coconut-matcha > :nth-child(5):checked) {
+    --coconut-matcha-quantity: 4;
+  }
+
+  &:has(#quantity-coconut-matcha > :nth-child(6):checked) {
+    --coconut-matcha-quantity: 5;
+  }
+
+  &:has(#quantity-coconut-matcha > :nth-child(n+2):checked) .order-row-coconut-matcha {
+    display: grid;
+  }
+
+  &:has(#quantity-vanilla-matcha > :nth-child(2):checked) {
+    --vanilla-matcha-quantity: 1;
+  }
+
+  &:has(#quantity-vanilla-matcha > :nth-child(3):checked) {
+    --vanilla-matcha-quantity: 2;
+  }
+
+  &:has(#quantity-vanilla-matcha > :nth-child(4):checked) {
+    --vanilla-matcha-quantity: 3;
+  }
+
+  &:has(#quantity-vanilla-matcha > :nth-child(5):checked) {
+    --vanilla-matcha-quantity: 4;
+  }
+
+  &:has(#quantity-vanilla-matcha > :nth-child(6):checked) {
+    --vanilla-matcha-quantity: 5;
+  }
+
+  &:has(#quantity-vanilla-matcha > :nth-child(n+2):checked) .order-row-vanilla-matcha {
+    display: grid;
+  }
+
+  &:has(#quantity-matcha-frappe > :nth-child(2):checked) {
+    --matcha-frappe-quantity: 1;
+  }
+
+  &:has(#quantity-matcha-frappe > :nth-child(3):checked) {
+    --matcha-frappe-quantity: 2;
+  }
+
+  &:has(#quantity-matcha-frappe > :nth-child(4):checked) {
+    --matcha-frappe-quantity: 3;
+  }
+
+  &:has(#quantity-matcha-frappe > :nth-child(5):checked) {
+    --matcha-frappe-quantity: 4;
+  }
+
+  &:has(#quantity-matcha-frappe > :nth-child(6):checked) {
+    --matcha-frappe-quantity: 5;
+  }
+
+  &:has(#quantity-matcha-frappe > :nth-child(n+2):checked) .order-row-matcha-frappe {
+    display: grid;
+  }
+
+  &:has(#quantity-pepsi > :nth-child(2):checked) {
+    --pepsi-quantity: 1;
+  }
+
+  &:has(#quantity-pepsi > :nth-child(3):checked) {
+    --pepsi-quantity: 2;
+  }
+
+  &:has(#quantity-pepsi > :nth-child(4):checked) {
+    --pepsi-quantity: 3;
+  }
+
+  &:has(#quantity-pepsi > :nth-child(5):checked) {
+    --pepsi-quantity: 4;
+  }
+
+  &:has(#quantity-pepsi > :nth-child(6):checked) {
+    --pepsi-quantity: 5;
+  }
+
+  &:has(#quantity-pepsi > :nth-child(n+2):checked) .order-row-pepsi {
+    display: grid;
+  }
+
+  &:has(#quantity-diet-pepsi > :nth-child(2):checked) {
+    --diet-pepsi-quantity: 1;
+  }
+
+  &:has(#quantity-diet-pepsi > :nth-child(3):checked) {
+    --diet-pepsi-quantity: 2;
+  }
+
+  &:has(#quantity-diet-pepsi > :nth-child(4):checked) {
+    --diet-pepsi-quantity: 3;
+  }
+
+  &:has(#quantity-diet-pepsi > :nth-child(5):checked) {
+    --diet-pepsi-quantity: 4;
+  }
+
+  &:has(#quantity-diet-pepsi > :nth-child(6):checked) {
+    --diet-pepsi-quantity: 5;
+  }
+
+  &:has(#quantity-diet-pepsi > :nth-child(n+2):checked) .order-row-diet-pepsi {
+    display: grid;
+  }
+
+  &:has(#quantity-7up > :nth-child(2):checked) {
+    --7up-quantity: 1;
+  }
+
+  &:has(#quantity-7up > :nth-child(3):checked) {
+    --7up-quantity: 2;
+  }
+
+  &:has(#quantity-7up > :nth-child(4):checked) {
+    --7up-quantity: 3;
+  }
+
+  &:has(#quantity-7up > :nth-child(5):checked) {
+    --7up-quantity: 4;
+  }
+
+  &:has(#quantity-7up > :nth-child(6):checked) {
+    --7up-quantity: 5;
+  }
+
+  &:has(#quantity-7up > :nth-child(n+2):checked) .order-row-7up {
+    display: grid;
+  }
+
+  &:has(#quantity-7up-zero > :nth-child(2):checked) {
+    --7up-zero-quantity: 1;
+  }
+
+  &:has(#quantity-7up-zero > :nth-child(3):checked) {
+    --7up-zero-quantity: 2;
+  }
+
+  &:has(#quantity-7up-zero > :nth-child(4):checked) {
+    --7up-zero-quantity: 3;
+  }
+
+  &:has(#quantity-7up-zero > :nth-child(5):checked) {
+    --7up-zero-quantity: 4;
+  }
+
+  &:has(#quantity-7up-zero > :nth-child(6):checked) {
+    --7up-zero-quantity: 5;
+  }
+
+  &:has(#quantity-7up-zero > :nth-child(n+2):checked) .order-row-7up-zero {
+    display: grid;
+  }
+
+  &:has(#quantity-fanta > :nth-child(2):checked) {
+    --fanta-quantity: 1;
+  }
+
+  &:has(#quantity-fanta > :nth-child(3):checked) {
+    --fanta-quantity: 2;
+  }
+
+  &:has(#quantity-fanta > :nth-child(4):checked) {
+    --fanta-quantity: 3;
+  }
+
+  &:has(#quantity-fanta > :nth-child(5):checked) {
+    --fanta-quantity: 4;
+  }
+
+  &:has(#quantity-fanta > :nth-child(6):checked) {
+    --fanta-quantity: 5;
+  }
+
+  &:has(#quantity-fanta > :nth-child(n+2):checked) .order-row-fanta {
+    display: grid;
+  }
+
+  &:has(#quantity-mirinda > :nth-child(2):checked) {
+    --mirinda-quantity: 1;
+  }
+
+  &:has(#quantity-mirinda > :nth-child(3):checked) {
+    --mirinda-quantity: 2;
+  }
+
+  &:has(#quantity-mirinda > :nth-child(4):checked) {
+    --mirinda-quantity: 3;
+  }
+
+  &:has(#quantity-mirinda > :nth-child(5):checked) {
+    --mirinda-quantity: 4;
+  }
+
+  &:has(#quantity-mirinda > :nth-child(6):checked) {
+    --mirinda-quantity: 5;
+  }
+
+  &:has(#quantity-mirinda > :nth-child(n+2):checked) .order-row-mirinda {
+    display: grid;
+  }
+
+  &:has(#quantity-red-bull > :nth-child(2):checked) {
+    --red-bull-quantity: 1;
+  }
+
+  &:has(#quantity-red-bull > :nth-child(3):checked) {
+    --red-bull-quantity: 2;
+  }
+
+  &:has(#quantity-red-bull > :nth-child(4):checked) {
+    --red-bull-quantity: 3;
+  }
+
+  &:has(#quantity-red-bull > :nth-child(5):checked) {
+    --red-bull-quantity: 4;
+  }
+
+  &:has(#quantity-red-bull > :nth-child(6):checked) {
+    --red-bull-quantity: 5;
+  }
+
+  &:has(#quantity-red-bull > :nth-child(n+2):checked) .order-row-red-bull {
+    display: grid;
+  }
+
+  &:has(#quantity-red-bull-sugarfree > :nth-child(2):checked) {
+    --red-bull-sugarfree-quantity: 1;
+  }
+
+  &:has(#quantity-red-bull-sugarfree > :nth-child(3):checked) {
+    --red-bull-sugarfree-quantity: 2;
+  }
+
+  &:has(#quantity-red-bull-sugarfree > :nth-child(4):checked) {
+    --red-bull-sugarfree-quantity: 3;
+  }
+
+  &:has(#quantity-red-bull-sugarfree > :nth-child(5):checked) {
+    --red-bull-sugarfree-quantity: 4;
+  }
+
+  &:has(#quantity-red-bull-sugarfree > :nth-child(6):checked) {
+    --red-bull-sugarfree-quantity: 5;
+  }
+
+  &:has(#quantity-red-bull-sugarfree > :nth-child(n+2):checked) .order-row-red-bull-sugarfree {
+    display: grid;
+  }
+
+  &:has(#quantity-red-bull-watermelon > :nth-child(2):checked) {
+    --red-bull-watermelon-quantity: 1;
+  }
+
+  &:has(#quantity-red-bull-watermelon > :nth-child(3):checked) {
+    --red-bull-watermelon-quantity: 2;
+  }
+
+  &:has(#quantity-red-bull-watermelon > :nth-child(4):checked) {
+    --red-bull-watermelon-quantity: 3;
+  }
+
+  &:has(#quantity-red-bull-watermelon > :nth-child(5):checked) {
+    --red-bull-watermelon-quantity: 4;
+  }
+
+  &:has(#quantity-red-bull-watermelon > :nth-child(6):checked) {
+    --red-bull-watermelon-quantity: 5;
+  }
+
+  &:has(#quantity-red-bull-watermelon > :nth-child(n+2):checked) .order-row-red-bull-watermelon {
+    display: grid;
+  }
+
+  &:has(#quantity-grape > :nth-child(2):checked) {
+    --grape-quantity: 1;
+  }
+
+  &:has(#quantity-grape > :nth-child(3):checked) {
+    --grape-quantity: 2;
+  }
+
+  &:has(#quantity-grape > :nth-child(4):checked) {
+    --grape-quantity: 3;
+  }
+
+  &:has(#quantity-grape > :nth-child(5):checked) {
+    --grape-quantity: 4;
+  }
+
+  &:has(#quantity-grape > :nth-child(6):checked) {
+    --grape-quantity: 5;
+  }
+
+  &:has(#quantity-grape > :nth-child(n+2):checked) .order-row-grape {
+    display: grid;
+  }
+
+  &:has(#quantity-lemon-mint > :nth-child(2):checked) {
+    --lemon-mint-quantity: 1;
+  }
+
+  &:has(#quantity-lemon-mint > :nth-child(3):checked) {
+    --lemon-mint-quantity: 2;
+  }
+
+  &:has(#quantity-lemon-mint > :nth-child(4):checked) {
+    --lemon-mint-quantity: 3;
+  }
+
+  &:has(#quantity-lemon-mint > :nth-child(5):checked) {
+    --lemon-mint-quantity: 4;
+  }
+
+  &:has(#quantity-lemon-mint > :nth-child(6):checked) {
+    --lemon-mint-quantity: 5;
+  }
+
+  &:has(#quantity-lemon-mint > :nth-child(n+2):checked) .order-row-lemon-mint {
+    display: grid;
+  }
+
+  &:has(#quantity-pomegranate > :nth-child(2):checked) {
+    --pomegranate-quantity: 1;
+  }
+
+  &:has(#quantity-pomegranate > :nth-child(3):checked) {
+    --pomegranate-quantity: 2;
+  }
+
+  &:has(#quantity-pomegranate > :nth-child(4):checked) {
+    --pomegranate-quantity: 3;
+  }
+
+  &:has(#quantity-pomegranate > :nth-child(5):checked) {
+    --pomegranate-quantity: 4;
+  }
+
+  &:has(#quantity-pomegranate > :nth-child(6):checked) {
+    --pomegranate-quantity: 5;
+  }
+
+  &:has(#quantity-pomegranate > :nth-child(n+2):checked) .order-row-pomegranate {
+    display: grid;
+  }
+
+  &:has(#quantity-mango > :nth-child(2):checked) {
+    --mango-quantity: 1;
+  }
+
+  &:has(#quantity-mango > :nth-child(3):checked) {
+    --mango-quantity: 2;
+  }
+
+  &:has(#quantity-mango > :nth-child(4):checked) {
+    --mango-quantity: 3;
+  }
+
+  &:has(#quantity-mango > :nth-child(5):checked) {
+    --mango-quantity: 4;
+  }
+
+  &:has(#quantity-mango > :nth-child(6):checked) {
+    --mango-quantity: 5;
+  }
+
+  &:has(#quantity-mango > :nth-child(n+2):checked) .order-row-mango {
+    display: grid;
+  }
+
+  &:has(#quantity-orange > :nth-child(2):checked) {
+    --orange-quantity: 1;
+  }
+
+  &:has(#quantity-orange > :nth-child(3):checked) {
+    --orange-quantity: 2;
+  }
+
+  &:has(#quantity-orange > :nth-child(4):checked) {
+    --orange-quantity: 3;
+  }
+
+  &:has(#quantity-orange > :nth-child(5):checked) {
+    --orange-quantity: 4;
+  }
+
+  &:has(#quantity-orange > :nth-child(6):checked) {
+    --orange-quantity: 5;
+  }
+
+  &:has(#quantity-orange > :nth-child(n+2):checked) .order-row-orange {
+    display: grid;
+  }
+
+  &:has(#quantity-strawberry > :nth-child(2):checked) {
+    --strawberry-quantity: 1;
+  }
+
+  &:has(#quantity-strawberry > :nth-child(3):checked) {
+    --strawberry-quantity: 2;
+  }
+
+  &:has(#quantity-strawberry > :nth-child(4):checked) {
+    --strawberry-quantity: 3;
+  }
+
+  &:has(#quantity-strawberry > :nth-child(5):checked) {
+    --strawberry-quantity: 4;
+  }
+
+  &:has(#quantity-strawberry > :nth-child(6):checked) {
+    --strawberry-quantity: 5;
+  }
+
+  &:has(#quantity-strawberry > :nth-child(n+2):checked) .order-row-strawberry {
+    display: grid;
+  }
+
+  &:has(#quantity-guava > :nth-child(2):checked) {
+    --guava-quantity: 1;
+  }
+
+  &:has(#quantity-guava > :nth-child(3):checked) {
+    --guava-quantity: 2;
+  }
+
+  &:has(#quantity-guava > :nth-child(4):checked) {
+    --guava-quantity: 3;
+  }
+
+  &:has(#quantity-guava > :nth-child(5):checked) {
+    --guava-quantity: 4;
+  }
+
+  &:has(#quantity-guava > :nth-child(6):checked) {
+    --guava-quantity: 5;
+  }
+
+  &:has(#quantity-guava > :nth-child(n+2):checked) .order-row-guava {
+    display: grid;
+  }
+
+  &:has(#quantity-watermelon > :nth-child(2):checked) {
+    --watermelon-quantity: 1;
+  }
+
+  &:has(#quantity-watermelon > :nth-child(3):checked) {
+    --watermelon-quantity: 2;
+  }
+
+  &:has(#quantity-watermelon > :nth-child(4):checked) {
+    --watermelon-quantity: 3;
+  }
+
+  &:has(#quantity-watermelon > :nth-child(5):checked) {
+    --watermelon-quantity: 4;
+  }
+
+  &:has(#quantity-watermelon > :nth-child(6):checked) {
+    --watermelon-quantity: 5;
+  }
+
+  &:has(#quantity-watermelon > :nth-child(n+2):checked) .order-row-watermelon {
+    display: grid;
+  }
+
+  &:has(#quantity-tiramisu > :nth-child(2):checked) {
+    --tiramisu-quantity: 1;
+  }
+
+  &:has(#quantity-tiramisu > :nth-child(3):checked) {
+    --tiramisu-quantity: 2;
+  }
+
+  &:has(#quantity-tiramisu > :nth-child(4):checked) {
+    --tiramisu-quantity: 3;
+  }
+
+  &:has(#quantity-tiramisu > :nth-child(5):checked) {
+    --tiramisu-quantity: 4;
+  }
+
+  &:has(#quantity-tiramisu > :nth-child(6):checked) {
+    --tiramisu-quantity: 5;
+  }
+
+  &:has(#quantity-tiramisu > :nth-child(n+2):checked) .order-row-tiramisu {
+    display: grid;
+  }
+
+  &:has(#quantity-chocolate-cake > :nth-child(2):checked) {
+    --chocolate-cake-quantity: 1;
+  }
+
+  &:has(#quantity-chocolate-cake > :nth-child(3):checked) {
+    --chocolate-cake-quantity: 2;
+  }
+
+  &:has(#quantity-chocolate-cake > :nth-child(4):checked) {
+    --chocolate-cake-quantity: 3;
+  }
+
+  &:has(#quantity-chocolate-cake > :nth-child(5):checked) {
+    --chocolate-cake-quantity: 4;
+  }
+
+  &:has(#quantity-chocolate-cake > :nth-child(6):checked) {
+    --chocolate-cake-quantity: 5;
+  }
+
+  &:has(#quantity-chocolate-cake > :nth-child(n+2):checked) .order-row-chocolate-cake {
+    display: grid;
+  }
+
+  &:has(#quantity-cookie > :nth-child(2):checked) {
+    --cookie-quantity: 1;
+  }
+
+  &:has(#quantity-cookie > :nth-child(3):checked) {
+    --cookie-quantity: 2;
+  }
+
+  &:has(#quantity-cookie > :nth-child(4):checked) {
+    --cookie-quantity: 3;
+  }
+
+  &:has(#quantity-cookie > :nth-child(5):checked) {
+    --cookie-quantity: 4;
+  }
+
+  &:has(#quantity-cookie > :nth-child(6):checked) {
+    --cookie-quantity: 5;
+  }
+
+  &:has(#quantity-cookie > :nth-child(n+2):checked) .order-row-cookie {
+    display: grid;
+  }
+
+  &:has(#quantity-cheesecake > :nth-child(2):checked) {
+    --cheesecake-quantity: 1;
+  }
+
+  &:has(#quantity-cheesecake > :nth-child(3):checked) {
+    --cheesecake-quantity: 2;
+  }
+
+  &:has(#quantity-cheesecake > :nth-child(4):checked) {
+    --cheesecake-quantity: 3;
+  }
+
+  &:has(#quantity-cheesecake > :nth-child(5):checked) {
+    --cheesecake-quantity: 4;
+  }
+
+  &:has(#quantity-cheesecake > :nth-child(6):checked) {
+    --cheesecake-quantity: 5;
+  }
+
+  &:has(#quantity-cheesecake > :nth-child(n+2):checked) .order-row-cheesecake {
+    display: grid;
+  }
+
+  &:has(#quantity-brownie > :nth-child(2):checked) {
+    --brownie-quantity: 1;
+  }
+
+  &:has(#quantity-brownie > :nth-child(3):checked) {
+    --brownie-quantity: 2;
+  }
+
+  &:has(#quantity-brownie > :nth-child(4):checked) {
+    --brownie-quantity: 3;
+  }
+
+  &:has(#quantity-brownie > :nth-child(5):checked) {
+    --brownie-quantity: 4;
+  }
+
+  &:has(#quantity-brownie > :nth-child(6):checked) {
+    --brownie-quantity: 5;
+  }
+
+  &:has(#quantity-brownie > :nth-child(n+2):checked) .order-row-brownie {
+    display: grid;
+  }
+
+  &:has(#quantity-waffle > :nth-child(2):checked) {
+    --waffle-quantity: 1;
+  }
+
+  &:has(#quantity-waffle > :nth-child(3):checked) {
+    --waffle-quantity: 2;
+  }
+
+  &:has(#quantity-waffle > :nth-child(4):checked) {
+    --waffle-quantity: 3;
+  }
+
+  &:has(#quantity-waffle > :nth-child(5):checked) {
+    --waffle-quantity: 4;
+  }
+
+  &:has(#quantity-waffle > :nth-child(6):checked) {
+    --waffle-quantity: 5;
+  }
+
+  &:has(#quantity-waffle > :nth-child(n+2):checked) .order-row-waffle {
+    display: grid;
+  }
+
+  &:has(#quantity-lentil-soup > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-vegetable-barley-soup > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-mushroom-soup > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-chicken-soup > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-shrimp-soup > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-tomato-soup > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-kofta > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-kebab > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-kofta-halabi > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-mixed-grill > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-lamb-chops > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-lamb-tarb > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-sausage > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-veal-steak > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-grilled-chicken-breast > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-grilled-chicken-fillet > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-shish-tawook > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-half-chicken > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-chicken-shawarma > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-fried-shrimp > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-grilled-shrimp > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-butterfly-shrimp > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-garlic-shrimp > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-shrimp-tajin > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-espresso > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-double-espresso > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-americano > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-cappuccino > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-latte > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-flat-white > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-spanish-latte > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-caramel-macchiato > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-iced-coffee > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-coffee-frappe > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-iced-matcha > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-hot-matcha > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-strawberry-matcha > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-coconut-matcha > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-vanilla-matcha > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-matcha-frappe > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-pepsi > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-diet-pepsi > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-7up > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-7up-zero > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-fanta > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-mirinda > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-red-bull > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-red-bull-sugarfree > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-red-bull-watermelon > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-grape > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-lemon-mint > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-pomegranate > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-mango > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-orange > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-strawberry > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-guava > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-watermelon > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-tiramisu > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-chocolate-cake > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-cookie > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-cheesecake > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-brownie > :nth-child(n+2):checked) .send-button,
+  &:has(#quantity-waffle > :nth-child(n+2):checked) .send-button {
+    pointer-events: auto;
+    opacity: 1;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--color-page-background);
+  color: var(--color-text);
+  font: 400 16px/1.55 Nunito, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Fraunces, Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  color: var(--color-green-dark);
+  margin-top: 10px;
+  margin-bottom: 18px;
+  padding-left: 4px;
+}
+
+label {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.page-switch {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.show-number {
+  font-style: normal;
+  counter-reset: shown-number var(--show);
+}
+.show-number::after {
+  content: counter(shown-number);
+}
+
+.page {
+  display: none;
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 16px 150px;
+}
+
+.page > * {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.page-number {
+  margin-top: 22px;
+  margin-bottom: 0;
+  text-align: center;
+  color: var(--color-text-soft);
+  font-size: 0.85rem;
+}
+
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: linear-gradient(var(--color-page-background) 82%, rgba(246, 243, 238, 0));
+  margin: 0 -16px !important;
+  max-width: none !important;
+  padding: calc(env(safe-area-inset-top, 0px) + 12px) 16px 16px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2px;
+}
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab,
+.shortcuts label {
+  flex: 0 0 auto;
+  padding: 9px 18px;
+  background: var(--color-card);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--color-green-dark);
+  white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(60, 80, 68, 0.08);
+  transition: background 0.2s, color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.tab:hover,
+.shortcuts label:hover {
+  background: var(--color-green-light);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(60, 80, 68, 0.12);
+}
+.tab.active {
+  background: var(--color-green);
+  color: #fff;
+}
+
+.items {
+  display: grid;
+  gap: 20px;
+}
+
+.item {
+  background: var(--color-card);
+  border-radius: 24px;
+  padding: 14px 14px 20px;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(60, 80, 68, 0.14);
+}
+
+.picture {
+  position: relative;
+  height: clamp(160px, 30vh, 250px);
+  border-radius: 16px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='30'%3E%3Ctext x='80' y='20' font-family='sans-serif' font-size='13' fill='%23b4bcb7' text-anchor='middle'%3EPhoto coming soon%3C/text%3E%3C/svg%3E") center no-repeat;
+  transition: transform 0.4s;
+}
+.item:hover .picture {
+  transform: scale(1.04);
+}
+.picture-image {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: center / contain no-repeat;
+}
+
+.name-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  margin: 16px 8px 0;
+}
+.item-name {
+  font-size: 1.28rem;
+  color: var(--color-text);
+}
+.price {
+  font-weight: 700;
+  color: var(--color-brown);
+  white-space: nowrap;
+  background: #f7efe6;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+.item-description {
+  color: var(--color-text-soft);
+  font-size: 0.95rem;
+  margin: 6px 8px 0;
+  max-width: 60ch;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 8px 0;
+  font-weight: 700;
+  color: var(--color-green-dark);
+}
+.quantity-select {
+  font: 700 1rem Nunito, system-ui, sans-serif;
+  color: var(--color-green-dark);
+  background: var(--color-green-light);
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+.quantity-select:hover {
+  background: #dbe8df;
+}
+
+.corner-buttons {
+  position: fixed;
+  right: max(14px, env(safe-area-inset-right, 0px));
+  bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  z-index: 10;
+  max-width: none !important;
+  margin: 0 !important;
+}
+.arrow-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-button {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  background: var(--color-green);
+  color: #fff;
+  border-radius: 16px;
+  font-size: 2rem;
+  line-height: 1;
+  padding-bottom: 4px;
+  box-shadow: 0 6px 16px rgba(60, 80, 68, 0.28);
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.nav-button:hover {
+  background: var(--color-green-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(60, 80, 68, 0.32);
+}
+.nav-button:active {
+  transform: scale(0.94);
+}
+
+.home-button {
+  background: var(--color-green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M3 11l9-8 9 8v10h-6v-6H9v6H3z'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+.home-button:hover {
+  background-color: var(--color-green-dark);
+}
+
+#home {
+  padding-top: max(36px, env(safe-area-inset-top, 0px));
+  padding-bottom: 120px;
+}
+
+.welcome {
+  text-align: center;
+  padding: 40px 0 30px;
+}
+.welcome h1 {
+  font-size: clamp(2rem, 7vw, 3.4rem);
+  color: var(--color-green-dark);
+}
+.welcome p {
+  color: var(--color-text-soft);
+  margin-top: 10px;
+}
+.welcome .welcome-small {
+  font-family: Fraunces, Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.3rem, 4.5vw, 1.9rem);
+  color: var(--color-brown);
+  margin: 0 0 4px;
+}
+
+.choices {
+  display: grid;
+  gap: 22px;
+}
+.choice {
+  background: var(--color-card);
+  border-radius: 28px;
+  padding: 22px;
+  box-shadow: var(--shadow-soft);
+}
+.choice-button {
+  display: block;
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #fff;
+  background: var(--color-green);
+  padding: 34px 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.choice-button:hover {
+  background: var(--color-green-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(60, 80, 68, 0.22);
+}
+.choice-button.cafe {
+  background: var(--color-cafe);
+}
+.choice-button.cafe:hover {
+  background: var(--color-cafe-dark);
+}
+.shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.cart-button {
+  position: fixed;
+  left: max(14px, env(safe-area-inset-left, 0px));
+  bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-brown);
+  color: #fff;
+  padding: 13px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(120, 80, 40, 0.3);
+  transition: transform 0.2s, background 0.2s;
+}
+.cart-button:hover {
+  background: var(--color-brown-dark);
+  transform: translateY(-2px);
+}
+.cart-icon {
+  width: 22px;
+  height: 22px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1 12H6L5 8z'/%3E%3Cpath d='M9 8V6a3 3 0 0 1 6 0v2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+#cart {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+}
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 45, 38, 0.45);
+}
+.cart-sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 88dvh;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--color-page-background);
+  border-radius: 28px 28px 0 0;
+  padding: 22px 20px calc(22px + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
+}
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.cart-header h2 {
+  margin: 0;
+  padding: 0;
+}
+.close-button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--color-card);
+  font-size: 1.8rem;
+  color: var(--color-green-dark);
+  box-shadow: 0 1px 4px rgba(60, 80, 68, 0.1);
+  transition: background 0.2s;
+}
+.close-button:hover {
+  background: var(--color-green-light);
+}
+
+.empty-message {
+  color: var(--color-text-soft);
+  overflow: hidden;
+  opacity: calc(1 - min(1, var(--order-item-count)));
+  max-height: calc((1 - min(1, var(--order-item-count))) * 4em);
+}
+
+.order-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.order-row {
+  display: none;
+  grid-template-columns: 1fr auto auto;
+  gap: 14px;
+  align-items: baseline;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--color-border);
+}
+.row-name {
+  font-weight: 600;
+}
+.row-quantity {
+  color: var(--color-text-soft);
+}
+.row-total {
+  font-weight: 700;
+  color: var(--color-brown);
+  min-width: 5.5em;
+  text-align: right;
+}
+
+.summary {
+  margin-top: 16px;
+  background: var(--color-card);
+  border-radius: 20px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-soft);
+}
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+.discount-line {
+  color: var(--color-green-dark);
+}
+.total-line {
+  border-top: 1px solid var(--color-border);
+  margin-top: 6px;
+  padding-top: 12px;
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+.discount-rule {
+  font-size: 0.85rem;
+  color: var(--color-text-soft);
+  margin-top: 6px;
+  opacity: calc(0.45 + var(--rule-on) * 0.55);
+  font-weight: calc(400 + var(--rule-on) * 300);
+}
+
+.notes {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.notes input,
+.notes textarea {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--color-text);
+  resize: vertical;
+}
+.notes input:focus,
+.notes textarea:focus {
+  outline: 2px solid var(--color-green);
+  border-color: transparent;
+}
+
+.cart-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.button {
+  flex: 1 1 140px;
+  text-align: center;
+  background: var(--color-green);
+  color: #fff;
+  border: 0;
+  padding: 14px 20px;
+  border-radius: 16px;
+  font: 700 1rem Nunito, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.button:hover {
+  background: var(--color-green-dark);
+  transform: translateY(-1px);
+}
+.light-button {
+  background: var(--color-card);
+  color: var(--color-green-dark);
+  box-shadow: 0 1px 4px rgba(60, 80, 68, 0.12);
+}
+.light-button:hover {
+  background: var(--color-green-light);
+}
+
+.send-button {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  background: var(--color-brown);
+  font-size: 1.1rem;
+  padding: 16px 20px;
+  pointer-events: none;
+  opacity: 0.4;
+}
+.send-button:hover {
+  background: var(--color-brown-dark);
+}
+
+.order-sent {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(30, 45, 38, 0.55);
+  visibility: hidden;
+  pointer-events: none;
+  transition: visibility 0s 100000s;
+}
+.send-button:active ~ .order-sent {
+  visibility: visible;
+  transition: none;
+}
+.order-sent-card {
+  position: relative;
+  width: min(100%, 460px);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--color-page-background);
+  border-radius: 28px;
+  padding: 26px 22px 22px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}
+.order-sent-card h2 {
+  margin: 0;
+  padding: 0;
+}
+.order-sent-text {
+  color: var(--color-text-soft);
+  margin: 6px 0 0;
+}
+.order-sent-list {
+  text-align: left;
+  margin-top: 12px;
+  pointer-events: none;
+}
+.order-sent-card .total-line {
+  margin-top: 12px;
+}
+.check-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 10px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-green);
+  color: #fff;
+  font-size: 2rem;
+}
+
+.order-sent-close,
+.order-sent-done {
+  pointer-events: auto;
+}
+.order-sent-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--color-card);
+  font-size: 1.7rem;
+  color: var(--color-green-dark);
+  box-shadow: 0 1px 4px rgba(60, 80, 68, 0.12);
+}
+.order-sent-done {
+  display: block;
+  margin-top: 18px;
+}
+
+@media (min-width: 760px) {
+  .page { padding: 0 32px 140px; }
+  .top-bar { margin: 0 -32px !important; padding-left: 32px; padding-right: 32px; }
+  .items { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .picture { height: clamp(220px, 38vh, 340px); }
+  .choices { grid-template-columns: 1fr 1fr; }
+  .cart-sheet {
+    left: auto;
+    top: 0;
+    max-height: none;
+    width: 440px;
+    border-radius: 28px 0 0 28px;
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.2);
+  }
+}
+
+@media (min-width: 1100px) {
+  .page > * { max-width: 1080px; }
+  .items { gap: 36px; }
+  .picture { height: 360px; }
+}
+
+@media (max-width: 380px) {
+  .cart-button-text { font-size: 0.85rem; }
+  .cart-button { padding: 11px 14px; }
+  .nav-button { width: 44px; height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+#go-home:checked ~ #home,
+#go-restaurant-page-1:checked ~ #restaurant-1,
+#go-restaurant-page-2:checked ~ #restaurant-2,
+#go-restaurant-page-3:checked ~ #restaurant-3,
+#go-restaurant-page-4:checked ~ #restaurant-4,
+#go-restaurant-page-5:checked ~ #restaurant-5,
+#go-restaurant-page-6:checked ~ #restaurant-6,
+#go-restaurant-page-7:checked ~ #restaurant-7,
+#go-restaurant-page-8:checked ~ #restaurant-8,
+#go-restaurant-page-9:checked ~ #restaurant-9,
+#go-restaurant-page-10:checked ~ #restaurant-10,
+#go-restaurant-page-11:checked ~ #restaurant-11,
+#go-restaurant-page-12:checked ~ #restaurant-12,
+#go-restaurant-page-13:checked ~ #restaurant-13,
+#go-cafe-page-1:checked ~ #cafe-1,
+#go-cafe-page-2:checked ~ #cafe-2,
+#go-cafe-page-3:checked ~ #cafe-3,
+#go-cafe-page-4:checked ~ #cafe-4,
+#go-cafe-page-5:checked ~ #cafe-5,
+#go-cafe-page-6:checked ~ #cafe-6,
+#go-cafe-page-7:checked ~ #cafe-7,
+#go-cafe-page-8:checked ~ #cafe-8,
+#go-cafe-page-9:checked ~ #cafe-9,
+#go-cafe-page-10:checked ~ #cafe-10,
+#go-cafe-page-11:checked ~ #cafe-11,
+#go-cafe-page-12:checked ~ #cafe-12,
+#go-cafe-page-13:checked ~ #cafe-13,
+#go-cafe-page-14:checked ~ #cafe-14,
+#go-cafe-page-15:checked ~ #cafe-15,
+#go-cafe-page-16:checked ~ #cafe-16,
+#go-cafe-page-17:checked ~ #cafe-17,
+#go-cafe-page-18:checked ~ #cafe-18,
+#go-cafe-page-19:checked ~ #cafe-19,
+#go-cafe-page-20:checked ~ #cafe-20 {
+  display: block;
+}
